@@ -9,7 +9,9 @@
 
 **6 个 GIF 分类 · 9 个 GIF 风格入口 · 56 个动态案例，另有动态绘本和品牌短片**
 
-[浏览风格](styles/README.md) · [完整作品库](GALLERY.md) · [怎么使用](GUIDE.md) · [Skill](SKILL.md) · [下载项目](https://github.com/WoYun520/gif-factory/archive/refs/heads/main.zip)
+[浏览风格](styles/README.md) · [完整作品库](GALLERY.md) · [怎么使用](GUIDE.md) · [Skill](SKILL.md) · [下载项目](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上游项目](https://github.com/WoYun520/gif-factory)
+
+**《守株待兔》剪纸动态绘本** · 7 页，约 33 秒，6 fps，配 J 音色普通话旁白。[观看 MP4](storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [编辑与重新导出](storybook-cutout/production-zf019/README.md)
 
 ## 精选：漫画印刷动态海报
 
