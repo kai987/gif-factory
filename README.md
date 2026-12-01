@@ -4,17 +4,24 @@
 
 参考画像をもとに、GIF スタンプ、動くポスター、短編アニメーションを作るための Codex スキル集です。ドット絵、人物やペットの写真、粘土風のマスコットなど、作りたい作品に合わせて画風と動きを選べます。
 
+<a id="shou-zhu-dai-tu"></a>
+
+## 切り絵の動く絵本『守株待兔』
+
+このフォークで制作した全 7 ページの切り絵アニメーションです。中国語（普通話）のナレーションには J（`zf_019`）を使用しています。約 33 秒、6 fps です。
+
+<video controls playsinline preload="none" width="640" style="max-width: 100%; height: auto;" aria-label="動く絵本『守株待兔』" poster="storybook-cutout/cover-zf019.jpg" src="storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4"></video>
+
+<!-- GitHub の README では、カバー画像からプロジェクトサイトのプレーヤーを開きます。 -->
+<a href="https://kai987.github.io/gif-factory/#shou-zhu-dai-tu" style="display: none;"><img src="storybook-cutout/cover-zf019.jpg" alt="鍬を振る農夫と、切り株に向かって走るウサギ" width="640"></a>
+
+[MP4 を開く](https://kai987.github.io/gif-factory/storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [編集・書き出し手順（日本語）](storybook-cutout/production-zf019/README.md)
+
 [ドット絵とゲーム](#pixel-games) · [イラストとアニメ](#illustration-anime) · [人物写真とペット](#people-pets) · [質感とマスコット](#materials-mascots) · [絵が切り替わるカード](#cards-transforms) · [ポスターと文字](#posters-type) · [ブランド動画](#brand-films) · [動く絵本](#storybooks)
 
 **6 分類・9 スタイルの GIF 作例 56 点に加え、動く絵本とブランド動画も収録しています。**
 
 [スタイル一覧](styles/README.md) · [作品ギャラリー](GALLERY.md) · [使い方](#usage) · [スキル定義](SKILL.md) · [ZIP をダウンロード](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上流リポジトリ](https://github.com/WoYun520/gif-factory)
-
-## 切り絵の動く絵本『守株待兔』
-
-中国の寓話を切り絵風のアニメーションにした全 7 ページの絵本です。約 33 秒、6 fps で、中国語（普通話）のナレーションには J 音色を使っています。
-
-[MP4 を見る](storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [編集・書き出し手順（日本語）](storybook-cutout/production-zf019/README.md)
 
 ## 漫画の印刷表現を取り入れた動くポスター
 

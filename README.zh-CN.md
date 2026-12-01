@@ -2,6 +2,19 @@
 
 [日本語](README.md) · **简体中文**
 
+<a id="shou-zhu-dai-tu"></a>
+
+## 剪纸动态绘本《守株待兔》
+
+本项目制作的 7 页剪纸动态绘本，配 J（`zf_019`）普通话旁白。片长约 33 秒，6 fps。
+
+<video controls playsinline preload="none" width="640" style="max-width: 100%; height: auto;" aria-label="剪纸动态绘本《守株待兔》" poster="storybook-cutout/cover-zf019.jpg" src="storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4"></video>
+
+<!-- GitHub 仓库首页通过封面打开项目网站上的播放器。 -->
+<a href="https://kai987.github.io/gif-factory/#shou-zhu-dai-tu" style="display: none;"><img src="storybook-cutout/cover-zf019.jpg" alt="农夫挥锄，兔子奔向树桩" width="640"></a>
+
+[打开 MP4](https://kai987.github.io/gif-factory/storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [编辑与重新导出](storybook-cutout/production-zf019/README.md)
+
 [像素与游戏](#pixel-games) · [插画与二次元](#illustration-anime) · [真人与宠物](#people-pets) · [材质与吉祥物](#materials-mascots) · [卡片与变画](#cards-transforms) · [海报与文字](#posters-type) · [品牌短片](#brand-films) · [动态绘本](#storybooks)
 
 **挑一种风格，给一张参考图，把角色、相片和想法做成 GIF，也能延伸成动态绘本。**
@@ -12,8 +25,6 @@
 **6 个 GIF 分类 · 9 个 GIF 风格入口 · 56 个动态案例，另有动态绘本和品牌短片**
 
 [浏览风格](styles/README.md) · [完整作品库](GALLERY.md) · [怎么使用](GUIDE.md) · [Skill](SKILL.md) · [下载项目](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上游项目](https://github.com/WoYun520/gif-factory)
-
-**《守株待兔》剪纸动态绘本** · 7 页，约 33 秒，6 fps，配 J 音色普通话旁白。[观看 MP4](storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [编辑与重新导出](storybook-cutout/production-zf019/README.md)
 
 ## 精选：漫画印刷动态海报
 
