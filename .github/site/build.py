@@ -79,11 +79,12 @@ def gallery(site, original):
         other = "zh" if ja else "ja"
         for page in range(1, count + 1):
             cards = []
-            for image in items[(page - 1) * per_page:page * per_page]:
+            for index, image in enumerate(items[(page - 1) * per_page:page * per_page]):
                 link = image.find_parent("a")
                 caption = escape(image.get("alt") or Path(image["data-motion"]).stem)
+                loading = "eager" if index < 4 else "lazy"
                 cards.append(f'<a href="{escape(link["href"])}"><img src="{image["src"]}" '
-                             f'data-motion="{escape(image["data-motion"])}" loading="lazy" '
+                             f'data-motion="{escape(image["data-motion"])}" loading="{loading}" '
                              f'alt="" decoding="async"><span lang="zh-Hans">{caption}</span></a>')
             previous = "← 前へ" if ja else "← 上一页"
             following = "次へ →" if ja else "下一页 →"
@@ -126,7 +127,10 @@ def reader(site):
     cues = ["WEBVTT", ""]
     for page, line, (title, _) in zip(pages, lines, BOOK_CAPTIONS, strict=True):
         start, end = page["start_frame"], page["end_frame"]
-        cues.extend([f"{timestamp(start)} --> {timestamp(end)} line:78%", line["text"], ""])
+        rows = line["text"].split("\n")
+        if len(rows) > 2 or any(not row or len(row) > 16 for row in rows):
+            raise ValueError(f"Reflow Japanese subtitles on page {page['number']}")
+        cues.extend([f"{timestamp(start)} --> {timestamp(end)} line:14%", line["text"], ""])
         image = f"thumbs/chapter-{page['number']}.jpg"
         subprocess.run([
             "ffmpeg", "-v", "error", "-nostdin", "-ss", str((start + end) / 12), "-i", FILM,

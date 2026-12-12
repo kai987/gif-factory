@@ -64,7 +64,7 @@ python3.12 -m venv .venv
 
 ## 日本語で再生する
 
-[絵本プレーヤー](https://kai987.github.io/gif-factory/watch.html)で音声と日本語字幕を個別に選べます。日本語音声は Kokoro-82M の jf_alpha で合成しました。各ページの日本語の本文と見出しは `ja.json`、録音は `audio-ja/take-01.flac` から `take-07.flac` にあります。台本を変更した場合は、日本語訳と録音も確認します。FLAC の comment タグには日本語の本文を記録します。
+[絵本プレーヤー](https://kai987.github.io/gif-factory/watch.html)で音声と日本語字幕を個別に選べます。日本語音声は Kokoro-82M の jf_alpha で合成しました。各ページの日本語の本文と見出しは `ja.json`、録音は `audio-ja/take-01.flac` から `take-07.flac` にあります。台本を変更した場合は、日本語訳と録音も確認します。FLAC の comment タグには日本語の本文から字幕用の改行を除いて記録します。
 
 ```sh
 .venv/bin/python storybook-cutout/production-zf019/japanese.py japanese.mp4

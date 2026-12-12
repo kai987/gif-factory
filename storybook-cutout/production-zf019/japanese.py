@@ -16,7 +16,7 @@ def build(movie):
             "ffprobe", "-v", "error", "-show_entries", "format=duration:format_tags=comment",
             "-of", "json", take,
         ]))["format"]
-        if metadata["tags"]["comment"] != line["text"]:
+        if metadata["tags"]["comment"] != line["text"].replace("\n", ""):
             raise ValueError(f"Japanese caption and take differ: {take}")
         count = (page["end_frame"] - page["start_frame"]) * 8000
         # Allow a short lead-in and half a second after each line.

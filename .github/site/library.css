@@ -35,7 +35,7 @@ label { white-space: nowrap; cursor: pointer; }
 section { min-width: 0; }
 video { display: block; width: 100%; height: auto; max-height: 76vh; background: #f9f1e1; }
 video:fullscreen { max-height: none; background: black; }
-video::cue { background: #34281fec; color: white; }
+video::cue { font-size: clamp(14px, 2vw, 26px); background: #34281fec; color: white; }
 .links { margin-top: 15px; font-size: 14px; }
 #chapters button {
   display: flex;
