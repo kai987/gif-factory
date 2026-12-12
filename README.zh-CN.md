@@ -11,9 +11,9 @@
 <video controls playsinline preload="none" width="640" style="max-width: 100%; height: auto;" aria-label="剪纸动态绘本《守株待兔》" poster="storybook-cutout/cover-zf019.jpg" src="storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4"></video>
 
 <!-- GitHub 仓库首页通过封面打开项目网站上的播放器。 -->
-<a href="https://kai987.github.io/gif-factory/#shou-zhu-dai-tu" style="display: none;"><img src="storybook-cutout/cover-zf019.jpg" alt="农夫挥锄，兔子奔向树桩" width="640"></a>
+<a href="https://kai987.github.io/gif-factory/watch.html?lang=zh" style="display: none;"><img src="storybook-cutout/cover-zf019.jpg" alt="农夫挥锄，兔子奔向树桩" width="640"></a>
 
-[打开 MP4](https://kai987.github.io/gif-factory/storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [编辑与重新导出](storybook-cutout/production-zf019/README.md)
+[选页观看 · 日语配音与字幕](https://kai987.github.io/gif-factory/watch.html?lang=zh) · [打开 MP4](https://kai987.github.io/gif-factory/storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [绘本制作包](https://kai987.github.io/gif-factory/storybook-production.zip) · [编辑与重新导出](storybook-cutout/production-zf019/README.md)
 
 [像素与游戏](#pixel-games) · [插画与二次元](#illustration-anime) · [真人与宠物](#people-pets) · [材质与吉祥物](#materials-mascots) · [卡片与变画](#cards-transforms) · [海报与文字](#posters-type) · [品牌短片](#brand-films) · [动态绘本](#storybooks)
 
@@ -24,7 +24,7 @@
 
 **6 个 GIF 分类 · 9 个 GIF 风格入口 · 56 个动态案例，另有动态绘本和品牌短片**
 
-[浏览风格](styles/README.md) · [完整作品库](GALLERY.md) · [怎么使用](GUIDE.md) · [Skill](SKILL.md) · [下载项目](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上游项目](https://github.com/WoYun520/gif-factory)
+[浏览风格](styles/README.md) · [分页浏览](https://kai987.github.io/gif-factory/gallery-zh-1.html) · [怎么使用](GUIDE.md) · [Skill](SKILL.md) · [仅下载技能](https://kai987.github.io/gif-factory/gif-factory-skill.zip) · [下载完整项目](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上游项目](https://github.com/WoYun520/gif-factory)
 
 ## 精选：漫画印刷动态海报
 
@@ -152,7 +152,7 @@
 
 在能生成图片、运行脚本的 Codex 里安装：
 
-> 帮我安装 GIF 工厂：https://github.com/WoYun520/gif-factory
+> 帮我安装 GIF 工厂：https://github.com/kai987/gif-factory
 
 然后给参考图、选风格，说想做什么：
 

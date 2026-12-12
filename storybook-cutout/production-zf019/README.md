@@ -45,10 +45,45 @@ python3.12 -m venv .venv
 
 短い文のページでは、元の18枚の絵をすべて見せるため、発声前に少し長めに動作を見せます。書き出しのたびにWAVから時間を測ります。`timing.json` は同梱の完成版を制作した時の記録です。
 
-## 制作バックアップを更新する
+## 完成版とバックアップを一緒に更新する
 
-新しい完成版を確定したら、上記の完成版パスに保存し、以下を実行します。現在の台本、素材、WAV、制作スクリプトと完成版をまとめ、新しいZIPの検査後に同名のバックアップを更新します。別名で残すときは、コマンドの末尾にZIPの出力パスを指定します。
+試作を確認したら、出力ファイル名を指定せずに次のコマンドを実行します。台本や音声だけを修正した場合は、保存済みの映像マスターを使います。
 
 ```sh
-.venv/bin/python storybook-cutout/production-zf019/backup.py
+.venv/bin/python storybook-cutout/production-zf019/render.py --approve
+```
+
+絵や動作を変更した場合は、試作時と同じように `--rebuild-scenes` も指定してください。検査に合格すると完成版、時間情報、再生成した映像マスター、ルート直下の制作 ZIP が更新されます。通常の書き出しでは新しいファイル名が必要です。
+
+```sh
+.venv/bin/python storybook-cutout/production-zf019/render.py --rebuild-scenes --approve
+.venv/bin/python storybook-cutout/production-zf019/verify.py
+```
+
+現在の保存内容を別の ZIP にまとめる場合は `backup.py my-backup.zip` を使います。ZIP を展開したら、新しいフォルダで冒頭の環境準備を行います。
+
+## 日本語で再生する
+
+[絵本プレーヤー](https://kai987.github.io/gif-factory/watch.html)で音声と日本語字幕を個別に選べます。日本語音声は Kokoro-82M の jf_alpha で合成しました。各ページの日本語の本文と見出しは `ja.json`、録音は `audio-ja/take-01.flac` から `take-07.flac` にあります。台本を変更した場合は、日本語訳と録音も確認します。FLAC の comment タグには日本語の本文を記録します。
+
+```sh
+.venv/bin/python storybook-cutout/production-zf019/japanese.py japanese.mp4
+```
+
+日本語版も元の映像を使うため、中国語の文字が画面に残ります。日本語字幕はウェブプレーヤー用の別ファイルです。
+
+## 画面の比率を選ぶ
+
+`--preset` で横長の `landscape`（1920×1080）、縦長の `portrait`（1080×1920）、正方形の `square`（1080×1080）を選べます。絵と文字を一緒に縦横比を保って収め、余白に紙の色を使います。
+
+```sh
+.venv/bin/python storybook-cutout/production-zf019/render.py --preset portrait mobile.mp4
+```
+
+## 別の絵本を作る
+
+同じフォルダの `template.json` を複製し、書名、映像マスター、フォント、各ページの本文と録音を指定します。パスは JSON ファイルからの相対パスです。任意のページ数に対応します。映像は 1 ページにつき 18 フレーム、6 fps で、1200×960 の中央に 1080×720 の絵を配置してください。表題と本文は書き出し時に合成されます。フォントは本文の全字形を含むものを選びます。専用の場面転換や最初の 2 ページの動作同期は『守株待兔』の標準書き出しで適用されます。
+
+```sh
+.venv/bin/python storybook-cutout/production-zf019/render.py --template storybook-cutout/production-zf019/template.json sample.mp4
 ```

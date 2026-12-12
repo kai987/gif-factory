@@ -1,6 +1,6 @@
 # GIF 工厂 · 使用与制作指南
 
-[返回首页](README.md) · [风格库](styles/README.md) · [完整作品库](GALLERY.md)
+[日本語](GUIDE.ja.md) · [返回首页](README.zh-CN.md) · [风格库](styles/README.md) · [完整作品库](GALLERY.md)
 
 ## 怎么用
 
@@ -8,7 +8,7 @@
 
 **1. 先安装。** 把这句话发给 Codex：
 
-> 帮我安装GIF 工厂 Skill：https://github.com/WoYun520/gif-factory
+> 帮我安装GIF 工厂 Skill：https://github.com/kai987/gif-factory
 
 Skill 就是给 Codex 用的做事指南，装好后它会按这套方法制作。
 

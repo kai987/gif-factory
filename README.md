@@ -13,15 +13,15 @@
 <video controls playsinline preload="none" width="640" style="max-width: 100%; height: auto;" aria-label="動く絵本『守株待兔』" poster="storybook-cutout/cover-zf019.jpg" src="storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4"></video>
 
 <!-- GitHub の README では、カバー画像からプロジェクトサイトのプレーヤーを開きます。 -->
-<a href="https://kai987.github.io/gif-factory/#shou-zhu-dai-tu" style="display: none;"><img src="storybook-cutout/cover-zf019.jpg" alt="鍬を振る農夫と、切り株に向かって走るウサギ" width="640"></a>
+<a href="https://kai987.github.io/gif-factory/watch.html" style="display: none;"><img src="storybook-cutout/cover-zf019.jpg" alt="鍬を振る農夫と、切り株に向かって走るウサギ" width="640"></a>
 
-[MP4 を開く](https://kai987.github.io/gif-factory/storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [編集・書き出し手順（日本語）](storybook-cutout/production-zf019/README.md)
+[ページを選ぶ・日本語音声と字幕](https://kai987.github.io/gif-factory/watch.html) · [MP4 を開く](https://kai987.github.io/gif-factory/storybook-cutout/output-narrated-zf019/shou-zhu-dai-tu.mp4) · [絵本の制作データ](https://kai987.github.io/gif-factory/storybook-production.zip) · [編集・書き出し手順](storybook-cutout/production-zf019/README.md)
 
 [ドット絵とゲーム](#pixel-games) · [イラストとアニメ](#illustration-anime) · [人物写真とペット](#people-pets) · [質感とマスコット](#materials-mascots) · [絵が切り替わるカード](#cards-transforms) · [ポスターと文字](#posters-type) · [ブランド動画](#brand-films) · [動く絵本](#storybooks)
 
 **6 分類・9 スタイルの GIF 作例 56 点に加え、動く絵本とブランド動画も収録しています。**
 
-[スタイル一覧](styles/README.md) · [作品ギャラリー](GALLERY.md) · [使い方](#usage) · [スキル定義](SKILL.md) · [ZIP をダウンロード](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上流リポジトリ](https://github.com/WoYun520/gif-factory)
+[スタイル一覧](styles/README.ja.md) · [作品ギャラリー](https://kai987.github.io/gif-factory/gallery-ja-1.html) · [使い方](#usage) · [スキル定義](SKILL.md) · [スキルのみ](https://kai987.github.io/gif-factory/gif-factory-skill.zip) · [プロジェクト全体](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip) · [上流リポジトリ](https://github.com/WoYun520/gif-factory)
 
 ## 漫画の印刷表現を取り入れた動くポスター
 
@@ -159,7 +159,7 @@
 
 「ドット絵で一連の動きを付けて、キャラクターごとに 5 点」や「元の写真をベースに、小さく動かす」といった指定もできます。試作の画風や動きが決まったら、その設定で残りの作品を作れます。GIF ファクトリーは `$pixel-gif-sticker-pack` で呼び出せます。
 
-[詳しい制作ガイド（中国語）](GUIDE.md) · [スタイル一覧（中国語）](styles/README.md)
+[制作ガイド](GUIDE.ja.md) · [スタイル一覧](styles/README.ja.md)
 
 <a id="表情包展厅"></a>
 <a id="动态海报展厅"></a>
@@ -169,7 +169,7 @@
 
 チャット用スタンプの作例 244 点と作り直した確認用サンプル 2 点、レンチキュラーカード 9 点、動くポスター 13 点に加え、動く絵本とブランド動画を掲載しています。クジラの女の子とドット絵の秘書キャラクターのシリーズは、ギャラリーの該当項目を開くと全作品を見られます。
 
-[作品ギャラリー](GALLERY.md) · [チャット用スタンプ](GALLERY.md#表情包展厅) · [レンチキュラーカード](GALLERY.md#电子光栅卡展厅) · [動くポスター](GALLERY.md#动态海报展厅)
+[作品ギャラリー](https://kai987.github.io/gif-factory/gallery-ja-1.html) · [チャット用スタンプ](GALLERY.md#表情包展厅) · [レンチキュラーカード](GALLERY.md#电子光栅卡展厅) · [動くポスター](GALLERY.md#动态海报展厅)
 
 <a id="品牌宣传片展厅"></a>
 <a id="brand-films"></a>

@@ -1,6 +1,6 @@
 # GIF 工厂 · 完整作品库
 
-[返回首页](README.md) · [按风格浏览](styles/README.md) · [使用指南](GUIDE.md)
+[返回首页](README.zh-CN.md) · [分页浏览](https://kai987.github.io/gif-factory/gallery-zh-1.html) · [按风格浏览](styles/README.md) · [使用指南](GUIDE.md)
 
 ## 表情包展厅
 
@@ -8,7 +8,7 @@
 
 **各系列默认收起；点击对应窗口即可展开分类动图。**
 
-[下载整个项目：244 张表情包示例＋2 张重做试样＋9 张光栅卡＋13 张动态海报＋品牌短片案例](https://github.com/WoYun520/gif-factory/archive/refs/heads/main.zip)
+[下载整个项目：244 张表情包示例＋2 张重做试样＋9 张光栅卡＋13 张动态海报＋品牌短片案例](https://github.com/kai987/gif-factory/archive/refs/heads/main.zip)
 
 ### 大肥鱼 · 精选动态预览
 
@@ -373,6 +373,8 @@
 <a id="动态绘本展厅"></a>
 
 ## 动态绘本展厅
+
+[《守株待兔》剪纸动态绘本 · 7 页 · 普通话和日语旁白](https://kai987.github.io/gif-factory/watch.html?lang=zh)
 
 <details>
 <summary><strong>📖 风送来的茶会 · 12页 · 54秒 · 真实书本与书写 · 点击展开</strong></summary>
